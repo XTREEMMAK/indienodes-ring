@@ -1,0 +1,6 @@
+# Member records carry a public verification_token (the same value creators
+# publish in their site's indienode-verification meta tag). It is not a
+# secret, but its shape trips Aikido's generic-api-key rule.
+exclude:
+  paths:
+    - members/
